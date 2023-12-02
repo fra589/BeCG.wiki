@@ -1,0 +1,1 @@
+<img width="100%" src="https://github.com/fra589/BeCG/blob/master/images/schemas_cablage.svg" />
