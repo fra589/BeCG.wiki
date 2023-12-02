@@ -1,4 +1,4 @@
-<h1 align="center"><img align="left" src='https://github.com/fra589/BeCG/blob/master/BeCG/data/BeCG-couleur.svg' width='22%' />Balance électronique pour mesure<br />du Centre de Gravité<br />des modèles réduits d'avion.</h1>
+<h1 align="center"><img align="left" src='https://github.com/fra589/BeCG/blob/master/BeCG/data/BeCG-couleur.svg' width='25%' />Balance électronique pour mesure<br />du Centre de Gravité<br />des modèles réduits d'avion.</h1>
 
 ## Fonctionnement de base :
 La balance affiche sur son écran : 
