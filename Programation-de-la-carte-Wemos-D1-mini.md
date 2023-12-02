@@ -22,7 +22,7 @@ Le firmware (partie du logiciel gérant le matériel) et l'application (partie g
 <p align="center"><img align="center" src="https://github.com/fra589/BeCG/assets/19529154/16d94fb8-982c-4119-acbf-ea7dbca35241" /></p>
 
 <h2 align="center" style="bold">
-Votre carte Wemos D1 mini est prête à faire fonctionner votre balance BeCG.
+Votre carte Wemos D1 mini est prête<br />à faire fonctionner votre balance BeCG.
 </h2>
 
 
