@@ -12,12 +12,13 @@ Lorsqu’elle est alimentée, la balance se comporte comme un point d’accès W
 Les 2 lignes du bas de l'écran indiquent l'identifiant WiFi (SSID) de la balance ainsi que son adresse IP.
 - Avec votre smartphone, accédez aux paramètres WiFi, vous devriez voir apparaitre le réseau de la balance sous la forme BeCG_XX:YY:ZZ : 
 <p align="center"><img align="center" src="https://github.com/fra589/BeCG/assets/19529154/d9b9f47a-c60e-449a-98a1-21ed7ad10dc4" width="320px" /></p>
-Connectez-vous à ce réseaux. La balance se comportant comme un "hot spot publique", votre smartphone devrait vous indiquer l'absence d'accès à Internet (ce qui est normal) et vous proposer d'accéder à la "page d'authentification du réseau". Acceptez cette option vous placera directement sur la page d'accueil de l'application de la balance : 
+Connectez-vous à ce réseaux. La balance se comportant comme un "hot spot publique", votre smartphone devrait vous indiquer l'absence d'accès à Internet (ce qui est normal) et vous proposer d'accéder à la "page d'authentification du réseau" ou à la "page d'accueil du réseau". Acceptez cette option vous placera directement sur la page d'accueil de l'application de la balance : 
 <p align="center"><img src="https://github.com/fra589/BeCG/assets/19529154/497b4574-f0a1-418d-8d7e-51d3d46df061" width="320px" /></p>
 Si votre smartphone ne vous redirige pas automatiquement vers la page de l'application BeCG, après avoir effectué la connexion, ouvrez votre navigateur Internet (Google Chrome par exemple) et entrez dans la barre d'adresse : http://10.10.10.10, ce qui correspond à l'adresse IP de la balance affichée au bas de son écran.
 
 ## 3) Calcul de lest pour ajustement du centrage
-Cliquez sur l'onglet "Calculs" permet d'entrer les éléments de lest pour modifier la position du centrage.
+Cliquez sur l'onglet "Calculs" permet d'entrer les éléments de lest pour modifier la position du centrage. 
+
 Par exemple, dans l'image ci-dessous, supposons que vous voulez déplacer le centrage de votre appareil à 84 mm du bord d'attaque en plaçant un lest à l'arrière du fuselage (à 800 mm du bord d'attaque : 
 
 - Entrez la valeur 84 dans le champ de saisie "Position CG désirée",
@@ -28,8 +29,9 @@ Par exemple, dans l'image ci-dessous, supposons que vous voulez déplacer le cen
 Les 3 champs ("Position CG désirée", "Masse du lest" et "Bras de levier du lest") peuvent être modifiés à tout instant. C'est le champ de saisie qui à la saisie la plus ancienne qui sera recalculé à chaque modification.
 
 ## 4) Configuration de la balance
-Cliquez sur le pictogramme : <img src="https://github.com/fra589/BeCG/blob/master/BeCG/data/settings.svg" /> en haut à droite pour atteindre la page de configuration de la balance : 
+Cliquez sur le pictogramme : <img src="https://github.com/fra589/BeCG/blob/master/BeCG/data/settings.svg" width="32px" /> en haut à droite pour atteindre la page de configuration de la balance : 
 <p align="center"><img src="https://github.com/fra589/BeCG/assets/19529154/ac5c1f47-9a1f-407d-bf7b-279e4dcad462" width="320px" /></p>
+Dans cette page, il vous est possible d'ajuster les dimensions de la balance si vous avez construit votre balance avec des dimensions différentes de celles qui vous sont proposées ici. Vous pouvez également modifier la valeur en grammes de votre masse d’étalonnage.
 
 ## 5) Connexion de la balance à un réseau WiFi
 
