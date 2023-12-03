@@ -33,6 +33,8 @@ Cliquez sur le pictogramme : <img src="https://github.com/fra589/BeCG/blob/maste
 <p align="center"><img src="https://github.com/fra589/BeCG/assets/19529154/ac5c1f47-9a1f-407d-bf7b-279e4dcad462" width="320px" /></p>
 Dans cette page, il vous est possible d'ajuster les dimensions de la balance si vous avez construit votre balance avec des dimensions différentes de celles qui vous sont proposées ici. Vous pouvez également modifier la valeur en grammes de votre masse d’étalonnage.
 
+Un click sur le pictogramme : <img src="https://github.com/fra589/BeCG/blob/master/BeCG/data/retour.svg" width="32px" /> en haut à droite de la fenêtre vous ramènera à la page d'accueil de l'application.
+
 ## 5) Connexion de la balance à un réseau WiFi
 
 ## 6) mise à jour du logiciel de la balance
