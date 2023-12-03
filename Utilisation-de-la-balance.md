@@ -2,6 +2,7 @@
 La balance BeCG peut être utilisée de manière autonome. L'alimentation électrique doit être assurée par une alimentation USB 5 volts 1A (connectée au secteur ou a un pack de batterie USB).
 Une fois alimentée, la balance BeCG affiche sur son écran, les masses mesurées sur les appuis BA (Bord d'Attaque) et BF (Bord de Fuite), la masse totale et la distance (en millimètres) entre les butées avant de bord d'attaque et le centre de gravité calculé.
 <p align="center"><img align="center" src="https://github.com/fra589/BeCG/blob/master/images/BeCG_screen.png" width="264px" /></p>
+
 - Un appuis court (<2 secondes) sur le bouton "Tare" permet de remettre l'affichage à 0 (zéro). Il est conseillé de l'effectuer avant chaque pesée.
 - Un appuis long (> 2 secondes) sur le bouton "Tare" lance la procédure d'étalonnage de la balance. Suivre ensuite les consignes qui s'affichent sur l'écran de la balance. Cette procédure, qui commence par une remise à 0, demande ensuite de placer une masse de calibrage (par défaut 500 grammes) sur l’appui Bord d'Attaque, puis, sur l’appui Bord de Fuite afin de mémoriser les paramètres des capteurs de masse. Cette procédure est à effectuer après chaque flashage ou mise à jour du firmware, ou lorsque vous constatez que la balance affiche des valeurs qui ne correspondent pas à la réalité.
 - Un appuis très long (>10 secondes) redémarre (reboot) le logiciel de la balance.
@@ -16,8 +17,19 @@ Connectez-vous à ce réseaux. La balance se comportant comme un "hot spot publi
 Si votre smartphone ne vous redirige pas automatiquement vers la page de l'application BeCG, après avoir effectué la connexion, ouvrez votre navigateur Internet (Google Chrome par exemple) et entrez dans la barre d'adresse : http://10.10.10.10, ce qui correspond à l'adresse IP de la balance affichée au bas de son écran.
 
 ## 3) Calcul de lest pour ajustement du centrage
+Cliquez sur l'onglet "Calculs" permet d'entrer les éléments de lest pour modifier la position du centrage.
+Par exemple, dans l'image ci-dessous, supposons que vous voulez déplacer le centrage de votre appareil à 84 mm du bord d'attaque en plaçant un lest à l'arrière du fuselage (à 800 mm du bord d'attaque : 
+
+- Entrez la valeur 84 dans le champ de saisie "Position CG désirée",
+- entrez 800 dans le champ de saisie "Bras de levier du lest"
+
+=> La valeur de la masse à ajouter est automatiquement affichée dans le champ de saisie "Masse du lest"
+<p align="center"><img src="https://github.com/fra589/BeCG/assets/19529154/34926787-b801-4104-b396-e44a0bedbda4" width="320px" /></p>
+Les 3 champs ("Position CG désirée", "Masse du lest" et "Bras de levier du lest") peuvent être modifiés à tout instant. C'est le champ de saisie qui à la saisie la plus ancienne qui sera recalculé à chaque modification.
 
 ## 4) Configuration de la balance
+Cliquez sur le pictogramme : <img src="https://github.com/fra589/BeCG/blob/master/BeCG/data/settings.svg" /> en haut à droite pour atteindre la page de configuration de la balance : 
+<p align="center"><img src="https://github.com/fra589/BeCG/assets/19529154/ac5c1f47-9a1f-407d-bf7b-279e4dcad462" width="320px" /></p>
 
 ## 5) Connexion de la balance à un réseau WiFi
 
