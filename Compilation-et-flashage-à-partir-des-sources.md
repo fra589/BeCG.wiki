@@ -1,3 +1,5 @@
+<p align="center">(Procédure fonctionnant sous Linux, macOS ou Windows)</p>
+
 ## Logiciels requis
 ### 1) IDE ARDUINO 1.8.X
 Le logiciel utilisé pour compiler le firmware et flasher la carte Wemos D1 mini est l'IDE Arduino Legacy (1.8._X_) disponible en téléchargement ici : https://www.arduino.cc/en/software.
