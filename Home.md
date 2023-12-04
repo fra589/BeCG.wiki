@@ -21,7 +21,7 @@ La balance est basée sur :
 - Une carte microcontrôleur WiFi ESP8266 de type [Wemos D1 mini](https://www.wemos.cc/en/latest/d1/d1_mini.html), 
 - deux capteurs de masse formés par une [cellule de charge et un module amplificateur HX711](https://www.amazon.fr/Ghulumn-Capteur-Cellule-Charge-Num%C3%A9Rique/dp/B0BZSF5ZJG),
 - un écran [I2C SSD1306 de 0.96 pouce](https://www.adafruit.com/product/326) (résolution 128x64),
-- une [structure développée maison](https://github.com/fra589/BeCG/tree/master/freecad), imprimée en 3D (avec en option un socle métallique pour plus de rigidité).
+- une [structure développée maison](https://github.com/fra589/BeCG/tree/master/freecad) à l'aide du logiciel open source [FreeCAD](https://www.freecad.org/index.php?lang=fr), imprimée en 3D (avec en option un socle métallique pour plus de rigidité).
 
 La précision de mesure estimée de la masse est de l'ordre de ±0.2g, celle du calcul de centrage est estimée à environ ±0.1mm.
 
