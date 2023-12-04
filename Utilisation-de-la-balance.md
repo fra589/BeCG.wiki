@@ -46,7 +46,10 @@ Au bas de la page de configuration de la balance, cliquez sur le lien "Configure
 <p align="center"><img src="https://github.com/fra589/BeCG/assets/19529154/521610d5-aaa3-42b6-b1c4-95673714def2" width="31%" />
 <img src="https://github.com/fra589/BeCG/assets/19529154/2f8b7aba-4e51-40bc-8f94-95335c53e768" width="31%" />
 <img src="https://github.com/fra589/BeCG/assets/19529154/9c691076-102f-4172-a8f1-c3d9c8247c31" width="31%" /></p>
+De plus, lorsqu'elle est connectée au réseau WiFi, l'écran de la balance indique le SSID auquel elle est connectée ainsi que l'adresse IP correspondante en lieu et place de ses propres SSID et adresse.
 
+Vous pouvez maintenant utiliser un navigateur depuis n'importe quel ordinateur connecté sur le même réseau que la balance pour y accéder avec l'adresse "http://becg.local" ou bien à l'aide de l'adresse IP indiquée (dans l'exemple ci-dessus : http://192.168.1.193)
+<p align="center"><img src="https://github.com/fra589/BeCG/assets/19529154/723f56cd-3fd4-4f9d-9ddb-6158f2d1e596" /></p>
 
 
 
