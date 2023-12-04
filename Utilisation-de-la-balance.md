@@ -63,4 +63,6 @@ Cliquez sur "Parcourir" et sélectionnez le fichier Firmware que vous venez de t
 <p align="center"><img src="https://github.com/fra589/BeCG/assets/19529154/2814dea3-331d-4f32-97e1-d9c3df41beb2" width="49%"/><img src="https://github.com/fra589/BeCG/assets/19529154/faa5d79e-4dd1-4167-b9db-771d132e9818" width="49%"/></p>
 
 Après envoi du Firmware et redémarrage de la balance, renouvelez l'opération en sélectionnant le bouton Application puis, le fichier téléchargé correspondant.<br />
-Une fois le deuxième fichier envoyé, la balance redémarrera une nouvelle fois et sera mise à jour avec la nouvelle version.
+__<p align="center">Une fois le deuxième fichier envoyé, la balance redémarrera une nouvelle fois et sera mise à jour avec la nouvelle version.</p>__
+
+<br/><br/>
