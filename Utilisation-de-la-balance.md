@@ -47,10 +47,20 @@ Au bas de la page de configuration de la balance, cliquez sur le lien "Configure
 <img src="https://github.com/fra589/BeCG/assets/19529154/2f8b7aba-4e51-40bc-8f94-95335c53e768" width="31%" />
 <img src="https://github.com/fra589/BeCG/assets/19529154/9c691076-102f-4172-a8f1-c3d9c8247c31" width="31%" /></p>
 De plus, lorsqu'elle est connectée au réseau WiFi, l'écran de la balance indique le SSID auquel elle est connectée ainsi que l'adresse IP correspondante en lieu et place de ses propres SSID et adresse.
+<p align="center"><img align="center" src="https://github.com/fra589/BeCG/blob/master/images/BeCG_screen2.png" width="264px" /></p>
 
-Vous pouvez maintenant utiliser un navigateur depuis n'importe quel ordinateur connecté sur le même réseau que la balance pour y accéder avec l'adresse "http://becg.local" ou bien à l'aide de l'adresse IP indiquée (dans l'exemple ci-dessus : http://192.168.1.193)
+Vous pouvez maintenant utiliser un navigateur depuis n'importe quel ordinateur connecté sur le même réseau que la balance pour y accéder avec l'adresse "__http://becg.local__" ou bien à l'aide de l'adresse IP indiquée (dans l'exemple ci-dessus : __http://192.168.1.193__).<br />
+
 <p align="center"><img src="https://github.com/fra589/BeCG/assets/19529154/723f56cd-3fd4-4f9d-9ddb-6158f2d1e596" /></p>
 
-
-
 ## 6) mise à jour du logiciel de la balance
+Lorsqu'une nouvelle version est publiée (correction de bug ou ajout de nouvelles fonctionnalités), rendez-vous dans la page https://github.com/fra589/BeCG/releases et téléchargez les dernières versions du Firmware et de l'application.
+Dans la page de configuration de la balance, cliquez sur le lien "__Mettre à jour la balance__".
+<p align="center"><img src="https://github.com/fra589/BeCG/assets/19529154/5c931fce-f744-4bd1-9fa7-722c948e648f" /></p>
+
+Par défaut, c'est le bouton Firmware qui est sélectionné ![image](https://github.com/fra589/BeCG/assets/19529154/bb5bc3e8-38cf-4e86-8462-b623aa8ae020)<br />
+Cliquez sur "Parcourir" et sélectionnez le fichier Firmware que vous venez de télécharger, puis, cliquez sur "Envoyer le fichier".
+<p align="center"><img src="https://github.com/fra589/BeCG/assets/19529154/2814dea3-331d-4f32-97e1-d9c3df41beb2" width="49%"/><img src="https://github.com/fra589/BeCG/assets/19529154/faa5d79e-4dd1-4167-b9db-771d132e9818" width="49%"/></p>
+
+Après envoi du Firmware et redémarrage de la balance, renouvelez l'opération en sélectionnant le bouton Application puis, le fichier téléchargé correspondant.<br />
+Une fois le deuxième fichier envoyé, la balance redémarrera une nouvelle fois et sera mise à jour avec la nouvelle version.
