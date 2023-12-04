@@ -38,5 +38,16 @@ Dans cette page, il vous est possible d'ajuster les dimensions de la balance si 
 - Un click sur le pictogramme : <img src="https://github.com/fra589/BeCG/blob/master/BeCG/data/retour.svg" width="32px" /> en haut à droite de la fenêtre vous ramènera à la page d'accueil de l'application.
 
 ## 5) Connexion de la balance à un réseau WiFi
+Au bas de la page de configuration de la balance, cliquez sur le lien "Configurer le réseau WiFi...". Vous obtiendrez la liste des réseaux à portée de connexion.
+
+- Cliquez sur le réseau auquel vous voulez connecter la balance,
+- Entrez le mot de passe correspondant à ce réseau,
+- Si le mot de passe est correct, la balance se connecte au réseau et indique dans les champs "Réseau en cours" les éléments correspondants.
+<p align="center"><img src="https://github.com/fra589/BeCG/assets/19529154/521610d5-aaa3-42b6-b1c4-95673714def2" width="31%" />
+<img src="https://github.com/fra589/BeCG/assets/19529154/2f8b7aba-4e51-40bc-8f94-95335c53e768" width="31%" />
+<img src="https://github.com/fra589/BeCG/assets/19529154/9c691076-102f-4172-a8f1-c3d9c8247c31" width="31%" /></p>
+
+
+
 
 ## 6) mise à jour du logiciel de la balance
