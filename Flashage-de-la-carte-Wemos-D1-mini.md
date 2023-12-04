@@ -1,3 +1,5 @@
+<p align="center">(Procédure fonctionnant sous Microsoft Windows)</p>
+
 Prérequis : Avant de commencer, vous devez avoir correctement installé le driver (disponible ici : https://www.wemos.cc/en/latest/ch340_driver.html) et connecté votre carte Wemos D1 mini.
 
 Le firmware (partie du logiciel gérant le matériel) et l'application (partie gérant l'interface web) de la balance BeCG sont disponible déja compilés et prêt à l'utilisation ici : https://github.com/fra589/BeCG/releases
