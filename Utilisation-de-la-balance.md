@@ -1,3 +1,7 @@
+## 0) Alimentation
+L'alimentation électrique de la balance se fait par la prise micro USB situe à l'arrière. Utilisez une alimentation 5 volts 1 ampère minimum (par exemple, un chargeur standard de téléphone portable ou une batterie USB "Power Bank").
+La connexion de la balance au port USB d'un ordinateur peut également suffire à son alimentation.
+
 ## 1) Utilisation autonome
 La balance BeCG peut être utilisée de manière autonome. L'alimentation électrique doit être assurée par une alimentation USB 5 volts 1A (connectée au secteur ou a un pack de batterie USB).
 Une fois alimentée, la balance BeCG affiche sur son écran, les masses mesurées sur les appuis BA (Bord d'Attaque) et BF (Bord de Fuite), la masse totale et la distance (en millimètres) entre les butées avant de bord d'attaque et le centre de gravité calculé.
